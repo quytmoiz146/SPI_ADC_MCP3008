@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="tb_arty_a7_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="glbl" />
+            <top_module name="tb_arty_a7" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="0.000000 us"></ZoomStartTime>
+      <ZoomEndTime time="393.050001 us"></ZoomEndTime>
+      <Cursor1Time time="393.050000 us"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="250"></NameColumnWidth>
+      <ValueColumnWidth column_width="195"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="21" />
+   <wvobject fp_name="/tb_arty_a7/dut/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_arty_a7/dut/sw" type="array">
+      <obj_property name="ElementShortName">sw[3:0]</obj_property>
+      <obj_property name="ObjectShortName">sw[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_arty_a7/dut/btn0" type="logic">
+      <obj_property name="ElementShortName">btn0</obj_property>
+      <obj_property name="ObjectShortName">btn0</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_arty_a7/dut/rst_n" type="logic">
+      <obj_property name="ElementShortName">rst_n</obj_property>
+      <obj_property name="ObjectShortName">rst_n</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_arty_a7/dut/scan_enable" type="logic">
+      <obj_property name="ElementShortName">scan_enable</obj_property>
+      <obj_property name="ObjectShortName">scan_enable</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_arty_a7/dut/sel" type="array">
+      <obj_property name="ElementShortName">sel[2:0]</obj_property>
+      <obj_property name="ObjectShortName">sel[2:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_arty_a7/dut/selected_adc" type="array">
+      <obj_property name="ElementShortName">selected_adc[9:0]</obj_property>
+      <obj_property name="ObjectShortName">selected_adc[9:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_arty_a7/dut/core/adc_cs_n" type="logic">
+      <obj_property name="ElementShortName">adc_cs_n</obj_property>
+      <obj_property name="ObjectShortName">adc_cs_n</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_arty_a7/dut/core/adc_sclk" type="logic">
+      <obj_property name="ElementShortName">adc_sclk</obj_property>
+      <obj_property name="ObjectShortName">adc_sclk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_arty_a7/dut/core/adc_mosi" type="logic">
+      <obj_property name="ElementShortName">adc_mosi</obj_property>
+      <obj_property name="ObjectShortName">adc_mosi</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_arty_a7/dut/core/adc_miso" type="logic">
+      <obj_property name="ElementShortName">adc_miso</obj_property>
+      <obj_property name="ObjectShortName">adc_miso</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_arty_a7/dut/core/u_mcp3008_ctrl/state" type="array">
+      <obj_property name="ElementShortName">state[2:0]</obj_property>
+      <obj_property name="ObjectShortName">state[2:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_arty_a7/dut/core/u_mcp3008_ctrl/channel" type="array">
+      <obj_property name="ElementShortName">channel[2:0]</obj_property>
+      <obj_property name="ObjectShortName">channel[2:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_arty_a7/dut/core/u_mcp3008_ctrl/spi_start" type="logic">
+      <obj_property name="ElementShortName">spi_start</obj_property>
+      <obj_property name="ObjectShortName">spi_start</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_arty_a7/dut/core/u_mcp3008_ctrl/spi_done" type="logic">
+      <obj_property name="ElementShortName">spi_done</obj_property>
+      <obj_property name="ObjectShortName">spi_done</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_arty_a7/dut/core/u_mcp3008_ctrl/spi_busy" type="logic">
+      <obj_property name="ElementShortName">spi_busy</obj_property>
+      <obj_property name="ObjectShortName">spi_busy</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_arty_a7/dut/core/u_mcp3008_ctrl/spi_tx_data" type="array">
+      <obj_property name="ElementShortName">spi_tx_data[23:0]</obj_property>
+      <obj_property name="ObjectShortName">spi_tx_data[23:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_arty_a7/dut/core/u_mcp3008_ctrl/spi_rx_data" type="array">
+      <obj_property name="ElementShortName">spi_rx_data[23:0]</obj_property>
+      <obj_property name="ObjectShortName">spi_rx_data[23:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_arty_a7/dut/core/u_mcp3008_ctrl/adc_data" type="array">
+      <obj_property name="ElementShortName">adc_data[79:0]</obj_property>
+      <obj_property name="ObjectShortName">adc_data[79:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_arty_a7/dut/core/u_mcp3008_ctrl/channel_valid" type="array">
+      <obj_property name="ElementShortName">channel_valid[7:0]</obj_property>
+      <obj_property name="ObjectShortName">channel_valid[7:0]</obj_property>
+      <obj_property name="Radix">BINARYRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_arty_a7/dut/core/u_mcp3008_ctrl/frame_valid" type="logic">
+      <obj_property name="ElementShortName">frame_valid</obj_property>
+      <obj_property name="ObjectShortName">frame_valid</obj_property>
+   </wvobject>
+</wave_config>

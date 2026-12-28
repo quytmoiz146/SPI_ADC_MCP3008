@@ -1,0 +1,25 @@
+# Vivado generated directories
+.Xil/
+*.cache/
+*.gen/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.srcs/utils_1/
+
+# Vivado logs, journals & temp files
+vivado*.jou
+vivado*.log
+vivado*.str
+*.backup.jou
+*.backup.log
+
+# Build & simulation outputs
+*.bit
+*.bin
+*.ltx
+*.dcp
+*.wdb
+*.vcd
+*.pb
